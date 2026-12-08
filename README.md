@@ -3,14 +3,14 @@
   Publish in the special profile repo named after the GitHub username,
   together with the logo file:
     Lanzinx/Lanzinx/README.md
-    Lanzinx/Lanzinx/lnzx-logo-final.webp
+    Lanzinx/Lanzinx/lnzx-logo-sharp.png
   Username stays Lanzinx — "lnzx" is taken by another user.
   Identity: Islan Ferreira (lnzx).
 -->
 
 <div align="center">
 
-<img src="lnzx-logo-final.webp" width="200" alt="lnzx">
+<img src="lnzx-logo-sharp.png" width="200" alt="lnzx">
 
 # Islan Ferreira
 
