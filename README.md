@@ -3,14 +3,14 @@
   Publish in the special profile repo named after the GitHub username,
   together with the logo file:
     Lanzinx/Lanzinx/README.md
-    Lanzinx/Lanzinx/lnzx-logo-glitch.webp
+    Lanzinx/Lanzinx/lnzx-logo-final.webp
   Username stays Lanzinx — "lnzx" is taken by another user.
   Identity: Islan Ferreira (lnzx).
 -->
 
 <div align="center">
 
-![LNZX](lnzx-logo-glitch.webp)
+<img src="lnzx-logo-final.webp" width="200" alt="lnzx">
 
 # Islan Ferreira
 
@@ -21,16 +21,6 @@
 [![Security Research](https://img.shields.io/badge/Security%20Research-CVEs-8A2BE2)](https://github.com/Lanzinx/security-research)
 
 </div>
-
-## About
-
-I find vulnerabilities in open-source libraries and Joomla extensions —
-with an eye for incomplete fixes. Every finding is reported privately to
-the vendor/CNA first, through coordinated disclosure, and only published
-after the CVE is public.
-
-**Pentester / Offensive Security Analyst III** at Tempest since January
-2022 — web, mobile (Android) and API penetration testing.
 
 ## Published CVEs
 
