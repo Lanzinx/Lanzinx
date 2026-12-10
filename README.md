@@ -26,13 +26,15 @@
 
 | CVE | Title | Severity | Credit |
 | --- | --- | --- | --- |
+| [CVE-2026-145523](https://github.com/Lanzinx/security-research/tree/main/CVE-2026-145523) | Kunena: Stored XSS via [soundcloud] BBCode Tag | 8.6 High (CVSS 4.0) | Islan Ferreira (sole credit) |
 | [CVE-2026-146588](https://github.com/Lanzinx/security-research/tree/main/CVE-2026-146588) | node-fetch: Credential Exposure via Cross-Port Redirect | 8.2 High (CVSS 4.0) | Islan Ferreira (with a co-finder) |
 | [CVE-2026-136378](https://github.com/Lanzinx/security-research/tree/main/CVE-2026-136378) | HikaShop: Open Redirect via Bypass of Redirect URL Validation | 5.1 Medium (CVSS 4.0) | Islan Ferreira (sole credit) |
 
 Full write-ups and reproducible proof-of-concept code:
 **[Lanzinx/security-research](https://github.com/Lanzinx/security-research)**
 
-CVE records: [CVE-2026-146588](https://www.cve.org/CVERecord?id=CVE-2026-146588) ·
+CVE records: [CVE-2026-145523](https://www.cve.org/CVERecord?id=CVE-2026-145523) ·
+[CVE-2026-146588](https://www.cve.org/CVERecord?id=CVE-2026-146588) ·
 [CVE-2026-136378](https://www.cve.org/CVERecord?id=CVE-2026-136378)
 
 ## Certifications
